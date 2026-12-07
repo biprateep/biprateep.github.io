@@ -75,7 +75,7 @@ permissions:
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
@@ -102,7 +102,7 @@ jobs:
         # not preinstalled on ubuntu-24.04 runner images
         run: |
           sudo apt-get update
-          sudo apt-get install -y imagemagick
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends imagemagick
       - name: Install and Build 🔧
         run: |
           pip3 install --upgrade jupyter
