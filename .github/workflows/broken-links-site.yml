@@ -14,21 +14,22 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+      - name: Checkout media assets (orphan branch) 🖼️
+        uses: actions/checkout@v4
+        with:
+          ref: assets
+          path: .assets_orphan
+      - name: Hydrate media assets 📂
+        run: |
+          rm -rf .assets_orphan/.git
+          mkdir -p assets
+          cp -R .assets_orphan/. assets/
+          rm -rf .assets_orphan
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.2.2"
           bundler-cache: true
-      - name: Update _config.yml ⚙️
-        uses: fjogeleit/yaml-update-action@main
-        with:
-          commitChange: false
-          valueFile: "_config.yml"
-          changes: |
-            {
-              "giscus.repo": "${{ github.repository }}",
-              "baseurl": ""
-            }
       - name: Install ImageMagick 🪄
         # needed by jekyll-imagemagick to generate responsive webp images;
         # not preinstalled on ubuntu-24.04 runner images

@@ -13,3 +13,9 @@ vendor
 .cite-check/
 _bibliography/.cite-check/
 __pycache__/
+
+# Binary media & documents are stored on the orphan `assets` branch
+assets/img/
+assets/pdf/
+assets/video/
+assets/audio/

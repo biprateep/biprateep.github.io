@@ -50,4 +50,4 @@ jobs:
           fail: true
           # removed md files that include liquid tags
           # unsplash.com is excluded because it returns 401 to non-browser clients
-          args: --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude 'unsplash\.com' --verbose --no-progress './**/*.md' './**/*.html'
+          args: --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude-path docs/AL_FOLIO_BLOG_REFERENCE.md --exclude-path _pages/templates --exclude 'unsplash\.com' --verbose --no-progress './**/*.md' './**/*.html'

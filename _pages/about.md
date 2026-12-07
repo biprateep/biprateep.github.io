@@ -14,7 +14,7 @@ profile:
     <p><a href="mailto:biprateep@pitt.edu">biprateep@pitt.edu</a></p>
 
 news: false # includes a list of news items
-latest_posts: false # includes a list of the newest posts
+latest_posts: true # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
@@ -23,4 +23,4 @@ I am currently an [Eric and Wendy Schmidt AI in Science Fellow](https://schmidtf
 
 My work involves developing statistical machine-learning tools to study the formation and evolution of the Universe and the galaxies within. I also work on designing large astronomical sky surveys which enable such statistical studies and am "[builder](https://www.desi.lbl.gov/collaboration/desi-builders/)" of the [Dark Energy Spectroscopic Instrument (DESI)](https://www.desi.lbl.gov/) collaboration. I am also passionate about developing a scientific community that is accessible and welcoming to all.
 
-You can find my [CV]({{ '/cv/' | relative_url }}) and my publications along with an up-to-date citation record [here](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-5665-7912&sort=date%20desc%2C%20bibcode%20desc&p_=0).
+You can find my [CV](https://biprateep.de/CV/CV_Biprateep_Dey.pdf) and my publications along with an up-to-date citation record [here](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-5665-7912&sort=date%20desc%2C%20bibcode%20desc&p_=0).

@@ -29,7 +29,7 @@ pagination:
   </div>
   {% endif %}
 
-{% if site.display_tags or site.display_categories %}
+{% if site.display_tags.size > 0 or site.display_categories.size > 0 %}
 
   <div class="tag-category-list">
     <ul class="p-0 m-0">
@@ -56,7 +56,7 @@ pagination:
   </div>
   {% endif %}
 
-{% assign featured_posts = site.posts | where: "featured", "true" %}
+{% assign featured_posts = site.posts | where: "featured", true %}
 {% if featured_posts.size > 0 %}
 <br>
 
@@ -101,13 +101,14 @@ pagination:
 
 {% endif %}
 
-  <ul class="post-list">
+{% if page.pagination.enabled and paginator %}
+  {% assign postlist = paginator.posts %}
+{% else %}
+  {% assign postlist = site.posts %}
+{% endif %}
 
-    {% if page.pagination.enabled %}
-      {% assign postlist = paginator.posts %}
-    {% else %}
-      {% assign postlist = site.posts %}
-    {% endif %}
+{% if postlist and postlist.size > 0 %}
+  <ul class="post-list">
 
     {% for post in postlist %}
 
@@ -182,8 +183,11 @@ pagination:
     {% endfor %}
 
   </ul>
+{% else %}
+  <p class="text-center text-muted mt-5">No posts so far...</p>
+{% endif %}
 
-{% if page.pagination.enabled %}
+{% if page.pagination.enabled and paginator %}
 {% include pagination.liquid %}
 {% endif %}
 

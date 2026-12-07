@@ -3,7 +3,7 @@ layout: page
 permalink: /repositories/
 title: Repositories
 description: Open-source software, astronomical pipelines, and machine learning packages.
-nav: true
+nav: false
 nav_order: 4
 ---
 

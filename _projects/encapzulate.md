@@ -5,6 +5,6 @@ description: Documentation, visualisations, codes and data sets for the paper, "
 
 img: assets/img/projects/encapzulate.png
 redirect: https://biprateep.github.io/encapZulate-1
-importance: 3
+importance: 2
 category: Science
 ---
